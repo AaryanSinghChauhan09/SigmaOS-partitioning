@@ -1,6 +1,6 @@
 ---
 name: sigmaos-partitioning-maintenance
-description: Maintain SigmaOS-partitioning (system): No GitHub description is set; component scope remains unclassified.
+description: "Maintain SigmaOS-partitioning (system): No GitHub description is set; component scope remains unclassified."
 ---
 
 # SigmaOS-partitioning Maintenance & Parity Skill
