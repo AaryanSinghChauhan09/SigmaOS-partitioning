@@ -1,6 +1,6 @@
 # SigmaOS-partitioning
 
-No GitHub description is set; component scope remains unclassified.
+guided partition-layout planner.
 
 - **Category:** Filesystems
 - **Engine:** filesystem
