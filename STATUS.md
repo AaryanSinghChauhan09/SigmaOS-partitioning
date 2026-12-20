@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** No GitHub description is set; component scope remains unclassified.
+- **Description:** Computes aligned partition layouts for a disk of a given size — the planning half of partitioning; SigmaOS-gpart performs the actual table edits.
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-partitioning` · Version `0.1.0` · Kind `filesystem` · Category `Filesystems`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
