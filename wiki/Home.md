@@ -1,10 +1,10 @@
 # SigmaOS-partitioning
 
-No GitHub description is set; component scope remains unclassified
+Computes aligned partition layouts for a disk of a given size — the planning half of partitioning; SigmaOS-gpart performs the actual table edits
 
 ## Overview
 
-`SigmaOS-partitioning` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-partitioning` — Computes aligned partition layouts for a disk of a given size — the planning half of partitioning; SigmaOS-gpart performs the actual table edits. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 

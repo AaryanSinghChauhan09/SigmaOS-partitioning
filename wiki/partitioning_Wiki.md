@@ -1,6 +1,6 @@
 # SigmaOS-partitioning Component Wiki
 
-No GitHub description is set; component scope remains unclassified
+Computes aligned partition layouts for a disk of a given size — the planning half of partitioning; SigmaOS-gpart performs the actual table edits
 
 ## Component contract
 
