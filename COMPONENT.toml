@@ -7,7 +7,7 @@ description = "Computes aligned partition layouts for a disk of a given size —
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-partitioning"]
 depends_on = []
 
 [maturity]
