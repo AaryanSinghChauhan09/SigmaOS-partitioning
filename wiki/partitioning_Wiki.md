@@ -4,7 +4,7 @@ Computes aligned partition layouts for a disk of a given size — the planning h
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-partitioning`
 - **Maturity:** Implemented
 - **Language:** rust
 
