@@ -3,7 +3,7 @@ name = "sigmaos_partitioning"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS partitioning component"
+description = "Computes aligned partition layouts for a disk of a given size — the planning half of partitioning; SigmaOS-gpart performs the actual table edits"
 
 [dependencies]
 
